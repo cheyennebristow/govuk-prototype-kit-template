@@ -5,8 +5,8 @@
     "start": "node node_modules/govuk-prototype-kit/bin/cli start"
   },
   "dependencies": {
-    "@govuk-prototype-kit/common-templates": "2.0.1",
-    "govuk-frontend": "^5.11.1",
+    "@govuk-prototype-kit/common-templates": "^3.0.1",
+    "govuk-frontend": "^6.6.0",
     "govuk-prototype-kit": "^14.0.5"
   },
   "overrides": {
